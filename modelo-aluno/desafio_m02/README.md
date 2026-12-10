@@ -8,13 +8,13 @@
 
 | Arquivo | O que tem |
 |---|---|
-| `contatos.py` | (escreva aqui) |
-| `main.py` | (escreva aqui) |
+| `contatos.py` | tme as funções que serao execcutadas no main |
+| `main.py` | tem o codigo principal que usara as funções |
 
 ## O que ele faz
 
-(escreva aqui)
+Faz uma lista de contatos que pode ser alterada, fazendo coisas como conferir os numeros, cadastrar novos numeros e contatos, corrigir outros contatos, excluir contatos.
 
 ## Limitação conhecida
 
-(escreva aqui)
+qunado oprograma fecha se perde as informações

@@ -8,10 +8,10 @@
 
 | Arquivo | O que tem |
 |---|---|
-| `main.py` | (escreva aqui) |
-| `contatos.py` | (escreva aqui) |
-| `armazenamento.py` | (escreva aqui) |
-| `entrada.py` | (escreva aqui) |
+| `main.py` | executas as funcoes e é onde o usuario faz os requisitos |
+| `contatos.py` | onde faz as funcoes dos contatos |
+| `armazenamento.py` | onde faz o arquivo e armazena os contatos sem a perda depois de fechas o arquivo |
+| `entrada.py` | faz a mediação entre o main e o armazenamento) |
 
 ## Como os erros são tratados
 
